@@ -1,4 +1,10 @@
-# spend-trends
+# Ported to Rust + TypeScript
+
+See at https://github.com/akosdudas/spend-trend
+
+---
+
+# spend-trend
 
 A local, single-user household spending tracker: import bank CSVs, categorize transactions, and
 analyze spend over time. See `specs/00-overview.md` for the full design.
